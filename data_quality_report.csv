@@ -1,0 +1,25 @@
+check,affected_rows,action,details
+Rows at start,5000,Information,Raw dataset row count
+Missing cells at start,0,Report only,Feature missing values are imputed inside the training pipeline
+Exact duplicate rows,0,Removed,Kept the first occurrence
+Duplicate order IDs,0,Removed,Kept the first occurrence of each order_id
+Invalid or missing order_date,0,Removed,A valid order date is required for this dataset
+Missing required identifiers,0,Removed,"order_id, restaurant_id, delivery_partner_id"
+order_hour outside 0-23,0,Removed,Explicit domain validation
+non-positive order value,0,Removed,Explicit domain validation
+discount outside 0-1,0,Removed,Explicit domain validation
+non-positive distance,0,Removed,Explicit domain validation
+non-positive preparation time,0,Removed,Explicit domain validation
+negative partner experience,0,Removed,Explicit domain validation
+invalid weekend flag,0,Removed,Explicit domain validation
+invalid peak-hour flag,0,Removed,Explicit domain validation
+non-positive delivery time,0,Removed,Explicit domain validation
+customer rating outside 1-5,0,Removed,Explicit domain validation
+invalid delayed flag,0,Removed,Explicit domain validation
+Missing cells retained,0,Retained for pipeline imputation,Avoids dropping otherwise useful rows
+IQR outliers: order_value_inr,13,Flagged; not removed,IQR bounds: -62.415 to 900.885; review for business validity
+IQR outliers: distance_km,155,Flagged; not removed,IQR bounds: -3.340 to 10.680; review for business validity
+IQR outliers: prep_time_min,15,Flagged; not removed,IQR bounds: 2.850 to 35.250; review for business validity
+IQR outliers: delivery_time_min,56,Flagged; not removed,IQR bounds: 9.200 to 77.200; review for business validity
+Rows after cleaning,5000,Information,Cleaned dataset row count
+Rows removed by cleaning,0,Information,"Exact duplicates, duplicate IDs, missing required IDs/dates and invalid domain records; invalid-rule matches may overlap"

@@ -1,0 +1,9 @@
+FOOD DELIVERY DATA QUALITY SUMMARY
+Raw rows: 5000
+Cleaned rows: 5000
+Rows removed: 0
+Missing cells retained for ML imputation: 0
+Invalid domain rows removed (unique rows): 0
+IQR outliers are reported, not automatically removed.
+Cleaned file: data/processed/food_delivery_orders_cleaned.csv
+Detailed report: outputs/data_quality_report.csv

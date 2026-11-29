@@ -1,0 +1,81 @@
+restaurant_id,restaurant_name,primary_cuisine,restaurant_rating
+R001,Restaurant_001,Desserts,3.8
+R002,Restaurant_002,Biryani,4.4
+R003,Restaurant_003,Fast Food,3.8
+R004,Restaurant_004,Fast Food,3.7
+R005,Restaurant_005,Biryani,3.2
+R006,Restaurant_006,North Indian,4.5
+R007,Restaurant_007,South Indian,3.3
+R008,Restaurant_008,Pizza,3.8
+R009,Restaurant_009,Fast Food,3.6
+R010,Restaurant_010,North Indian,4.8
+R011,Restaurant_011,Fast Food,4.2
+R012,Restaurant_012,Pizza,3.2
+R013,Restaurant_013,Pizza,4.3
+R014,Restaurant_014,Pizza,4.7
+R015,Restaurant_015,Pizza,4.3
+R016,Restaurant_016,North Indian,4.1
+R017,Restaurant_017,Pizza,3.8
+R018,Restaurant_018,Chinese,4.3
+R019,Restaurant_019,Chinese,3.3
+R020,Restaurant_020,South Indian,3.6
+R021,Restaurant_021,Biryani,4.8
+R022,Restaurant_022,Desserts,4.4
+R023,Restaurant_023,North Indian,3.4
+R024,Restaurant_024,Pizza,4.3
+R025,Restaurant_025,South Indian,4.7
+R026,Restaurant_026,North Indian,4.3
+R027,Restaurant_027,Fast Food,4.2
+R028,Restaurant_028,Chinese,4.0
+R029,Restaurant_029,Pizza,4.2
+R030,Restaurant_030,Biryani,4.7
+R031,Restaurant_031,South Indian,3.7
+R032,Restaurant_032,Desserts,4.5
+R033,Restaurant_033,Desserts,4.3
+R034,Restaurant_034,Desserts,3.4
+R035,Restaurant_035,South Indian,3.6
+R036,Restaurant_036,Pizza,4.7
+R037,Restaurant_037,South Indian,3.8
+R038,Restaurant_038,Biryani,3.9
+R039,Restaurant_039,Chinese,3.8
+R040,Restaurant_040,Desserts,4.1
+R041,Restaurant_041,South Indian,3.3
+R042,Restaurant_042,South Indian,4.0
+R043,Restaurant_043,Pizza,4.0
+R044,Restaurant_044,Desserts,4.6
+R045,Restaurant_045,North Indian,3.6
+R046,Restaurant_046,Fast Food,3.9
+R047,Restaurant_047,Fast Food,4.1
+R048,Restaurant_048,Desserts,4.6
+R049,Restaurant_049,Pizza,4.4
+R050,Restaurant_050,Desserts,3.3
+R051,Restaurant_051,Chinese,3.8
+R052,Restaurant_052,South Indian,3.6
+R053,Restaurant_053,North Indian,3.4
+R054,Restaurant_054,Pizza,3.7
+R055,Restaurant_055,North Indian,4.2
+R056,Restaurant_056,South Indian,4.6
+R057,Restaurant_057,Desserts,4.7
+R058,Restaurant_058,South Indian,3.8
+R059,Restaurant_059,South Indian,3.6
+R060,Restaurant_060,Fast Food,4.2
+R061,Restaurant_061,Chinese,4.3
+R062,Restaurant_062,Desserts,4.1
+R063,Restaurant_063,South Indian,4.6
+R064,Restaurant_064,Pizza,3.9
+R065,Restaurant_065,North Indian,3.8
+R066,Restaurant_066,Fast Food,4.2
+R067,Restaurant_067,Desserts,4.3
+R068,Restaurant_068,South Indian,3.8
+R069,Restaurant_069,Biryani,3.6
+R070,Restaurant_070,Pizza,4.8
+R071,Restaurant_071,Desserts,4.4
+R072,Restaurant_072,North Indian,4.2
+R073,Restaurant_073,Desserts,3.7
+R074,Restaurant_074,Fast Food,4.8
+R075,Restaurant_075,Pizza,4.1
+R076,Restaurant_076,South Indian,3.7
+R077,Restaurant_077,South Indian,3.8
+R078,Restaurant_078,North Indian,3.8
+R079,Restaurant_079,North Indian,3.3
+R080,Restaurant_080,Chinese,3.9
